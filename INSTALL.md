@@ -1,19 +1,13 @@
-### [Foobar](https://foobar.com)
+### [Superset](https://github.com/nicholasgasior/gokrazy-superset)
 
-#### Install using Git
+#### Download
 
-If you are a git user, you can install the theme and keep up to date by cloning the repo:
-
-```bash
-git clone https://github.com/dracula/foobar.git
-```
-
-#### Install manually
-
-Download using the [GitHub `.zip` download](https://github.com/dracula/foobar/archive/main.zip) option and unzip them.
+- [Dracula (dark)](https://raw.githubusercontent.com/gusfune/dracula-for-superset/refs/heads/main/dracula.json)
+- [Alucard (light)](https://raw.githubusercontent.com/gusfune/dracula-for-superset/refs/heads/main/alucard.json)
 
 #### Activating theme
 
-1. Do this;
-2. Then that;
-3. Boom! It's working ✨
+1. Open Superset and go to **Settings**;
+2. Navigate to **Appearance**;
+3. Click **Import Theme** and select either `dracula.json` (dark) or `alucard.json` (light);
+4. The theme will be applied immediately.
