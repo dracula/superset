@@ -2,9 +2,9 @@
 
 > A dark theme for [Superset](https://github.com/nicholasgasior/gokrazy-superset).
 
-![Dracula](./screenshot-dracula.png)
+![Dracula](./screenshot/01-dracula.png)
 
-![Alucard](./screenshot-alucard.png)
+![Alucard](./screenshot/02-alucard.png)
 
 ## Themes
 
